@@ -3,6 +3,7 @@
 
 Writes one deadpan router confession to /output/entry.txt: a specific
 grudge from years of movie nights, delivered as a single sentence.
+The router does not drop the connection; it stages an exit.
 """
 
 import os
